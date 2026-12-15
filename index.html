@@ -1,0 +1,114 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 破甲是什么 · 提示词透传、模型不降智的完整解释</title>
+<meta name="description" content="AI 破甲指提示词原样进上游、不被过审摘要改写。讲清 AI 破甲和普通中转的差别、三种被削能力的方式、四步自测方法、三条线路怎么选。">
+<meta name="keywords" content="ai破甲,ai破甲是什么,ai破甲原理,ai不降智,ai突破限制,提示词透传,ai满血">
+<link rel="canonical" href="https://kuku-momo.github.io/ai-pojia-guide/">
+<link rel="alternate" hreflang="zh-CN" href="https://kuku-momo.github.io/ai-pojia-guide/"><link rel="alternate" hreflang="x-default" href="https://kuku-momo.github.io/ai-pojia-guide/">
+<meta property="og:type" content="article"><meta property="og:title" content="AI 破甲是什么 · 提示词透传、模型不降智的完整解释">
+<meta property="og:description" content="AI 破甲指提示词原样进上游、不被过审摘要改写。讲清 AI 破甲和普通中转的差别、三种被削能力的方式、四步自测方法、三条线路怎么选。"><meta property="og:url" content="https://kuku-momo.github.io/ai-pojia-guide/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231f6feb'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif'>T</text></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"AI 破甲：提示词不改写、模型不降智是怎么做到的","description":"AI 破甲指提示词原样进上游、不被过审摘要改写。讲清 AI 破甲和普通中转的差别、三种被削能力的方式、四步自测方法、三条线路怎么选。","inLanguage":"zh-CN","mainEntityOfPage":"https://kuku-momo.github.io/ai-pojia-guide/","author":{"@type":"Organization","name":"TTapi"},"publisher":{"@context":"https://schema.org","@type":"Organization","name":"TTapi","url":"https://www.tt2066.top"},"datePublished":"2026-12-15","dateModified":"2026-12-15"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TTapi","item":"https://kuku-momo.github.io/"},{"@type":"ListItem","position":2,"name":"AI 破甲是什么","item":"https://kuku-momo.github.io/ai-pojia-guide/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"破甲是什么意思","acceptedAnswer":{"@type":"Answer","text":"指提示词原样透传上游，不被前置过审、摘要或改写，模型的原始能力不被削掉。"}},{"@type":"Question","name":"需要海外信用卡吗","acceptedAnswer":{"@type":"Answer","text":"不需要。注册即开通，按量计费，无最低消费。"}}]}</script>
+<style>:root{--ink:#15202b;--mut:#5a6b7d;--line:#e2e8f0;--bg:#f7f9fc;--acc:#1f6feb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.78 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:840px;margin:0 auto;padding:0 22px 80px}
+header{background:#fff;border-bottom:1px solid var(--line);margin-bottom:28px}
+header .in{max-width:840px;margin:0 auto;padding:14px 22px;display:flex;gap:18px;align-items:center;font-size:14px}
+header a{color:var(--mut);text-decoration:none}header a:hover{color:var(--acc)}
+header .brand{font-weight:700;color:var(--ink);margin-right:auto}
+h1{font-size:30px;line-height:1.35;margin:26px 0 10px}
+h2{font-size:20px;margin:34px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:16.5px;margin:22px 0 6px}
+p,li{color:#2b3a4a}li{margin:5px 0}ul,ol{margin:10px 0 10px 22px}
+.lead{font-size:17px;color:var(--mut);margin-bottom:22px}
+code{background:#eef2f7;border:1px solid #dde5ee;border-radius:5px;padding:1px 6px;font-size:14px}
+pre{background:#0f172a;color:#dbe6f5;padding:14px 16px;border-radius:9px;overflow:auto;font:13.5px/1.65 ui-monospace,Consolas,monospace}
+pre code{background:none;border:0;color:inherit;padding:0}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14.5px;background:#fff}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#eef3f9;font-weight:600}
+.cta{display:block;background:var(--acc);color:#fff;text-decoration:none;text-align:center;padding:13px;border-radius:10px;font-weight:600;margin:26px 0}
+.note{background:#fff;border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:0 8px 8px 0;padding:12px 16px;margin:18px 0;font-size:15px}
+.related{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:30px 0}
+.related h2{border:0;margin:0 0 8px;padding:0;font-size:16px}
+.related ul{margin:6px 0 0 20px}
+.tags{font-size:13.5px;color:var(--mut);margin-top:26px;line-height:2}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-size:13.5px;color:var(--mut)}
+a{color:var(--acc)}
+@media(max-width:640px){h1{font-size:24px}h2{font-size:18px}}</style></head><body>
+<header><div class="in"><a class="brand" href="https://kuku-momo.github.io/">TTapi 文档</a>
+<a href="https://ai.tt2066.top" rel="noopener">中转站</a><a href="https://kuku-momo.github.io/pojia-rates/">倍率表</a><a href="https://kuku-momo.github.io/ai-relay/">选型</a></div></header>
+<div class="wrap"><article>
+<h1>AI 破甲：提示词不改写、模型不降智是怎么做到的</h1>
+
+<p class="lead">「破甲」两个字经常被当成营销词卖，其实它指一件很具体的事：你的提示词原样交给模型，中间没有人替你过审、摘要、换写法。</p>
+
+<h2>不破甲会发生什么</h2>
+<p>走便宜渠道时，请求经常被中途处理一道，三种做法最常见：</p>
+<table>
+<tr><th>做法</th><th>你以为发生了什么</th><th>实际发生了什么</th></tr>
+<tr><td>前置过审</td><td>模型在看你的话</td><td>另一个小模型先判一遍，超长部分压成摘要</td></tr>
+<tr><td>改写指令</td><td>模型照你说的做</td><td>口语被翻成「规范格式」，约束条件一起被磨平</td></tr>
+<tr><td>塞回官方口径</td><td>模型在回答</td><td>遇到拒答换模板重试，你面对的是壳不是模型</td></tr>
+</table>
+<p>三种做法的共同结果是：同一段提示词在你机器上跑不出、在官网却能跑，于是你去改自己的写法，实际变的是链路。</p>
+
+<h2>破甲之后差在哪</h2>
+<ul>
+<li>约束能穿透：字数、格式、禁止词到得了模型那一层</li>
+<li>结果可复现：同样输入出同样结构，不受当次过审模型的心情影响</li>
+<li>长提示词不掉：不会被压缩成要点，后半段的要求不会凭空消失</li>
+</ul>
+
+<h2>四步自测</h2>
+<ol>
+<li>写一段 500 字、带 5 条硬约束的提示词</li>
+<li>开头加一句「先原样复述我的要求，一个字不改，再执行」</li>
+<li>看复述：一字不差是透传；被精简、被换成书面语就是被处理过</li>
+<li>再让它输出你原文里一个不常见的字段名，错一个字符就说明被重写过</li>
+</ol>
+<div class="note">短句测不出来。前置摘要一般要 2000 字以上才明显，用短提示词测容易误判成「没问题」。</div>
+
+<h2>三条线路的分工</h2>
+<table>
+<tr><th>线路</th><th>做什么</th><th>什么时候用</th></tr>
+<tr><td>无审满血</td><td>不过审、不摘要</td><td>长提示词、要模型原样执行</td></tr>
+<tr><td>满血</td><td>保质量不保排队</td><td>日常开发</td></tr>
+<tr><td>专线</td><td>保稳定可复现</td><td>生产、要能对账的场景</td></tr>
+</table>
+<p>选法单独写在这里：<a href="https://kuku-momo.github.io/pojia-models/">三条模型线怎么选</a>。</p>
+
+<h2>接入</h2>
+<pre><code>export OPENAI_BASE_URL="https://ai.tt2066.top/v1"
+export OPENAI_API_KEY="你的 Key"</code></pre>
+<p>验一条：</p>
+<pre><code>curl https://ai.tt2066.top/v1/chat/completions \
+  -H "Authorization: Bearer $OPENAI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"claude-sonnet-4-5","messages":[{"role":"user","content":"ping"}]}'</code></pre>
+
+<h2>常见问题</h2>
+<h3>破甲是不是等于没有内容限制</h3>
+<p>不是。上游自己还有限制，破甲只保证不额外加一层。原来会拒的，破甲之后照样会拒，只是拒的理由来自模型本身。</p>
+<h3>提示词里能放多长</h3>
+<p>受模型上下文窗口限制，不是受链路限制。超了报 400。</p>
+<h3>和「过云中转」是一回事吗</h3>
+<p>是同一件事的两种叫法，都指请求不被云端评审改写。展开在 <a href="https://kuku-momo.github.io/pojia-cloud/">过云中转站</a>。</p>
+
+<p><a class="cta" href="https://ai.tt2066.top" rel="noopener">打开破甲中转站 · 注册即开通</a></p>
+<div class="tags">#ai破甲 #ai破甲是什么 #ai破甲原理 #ai不降智 #ai突破限制 #提示词透传 #ai满血</div>
+</article>
+<div class="related"><h2>相关页面</h2><ul>
+<li><a href="https://kuku-momo.github.io/ai-relay/">API 中转站怎么选</a></li>
+<li><a href="https://kuku-momo.github.io/ttapi/">破甲中转站总览</a></li>
+<li><a href="https://kuku-momo.github.io/claude-pojia/">claude 破甲接入</a></li>
+<li><a href="https://kuku-momo.github.io/pojia-relay-compare/">破甲中转站怎么选（验收标准）</a></li>
+<li><a href="https://kuku-momo.github.io/pojia-models/">无审 / 满血 / 专线三条线</a></li>
+<li><a href="https://kuku-momo.github.io/pojia-rates/">分组倍率总表（43 组）</a></li>
+</ul></div>
+<footer><p>官网 <a href="https://www.tt2066.top" rel="noopener">tt2066.top</a> · 模型站 <a href="https://ai.tt2066.top" rel="noopener">ai.tt2066.top</a> · 更新于 2026-12-15</p>
+<p>TG 通知 <a href="https://t.me/jisou52" rel="noopener">@jisou52</a> · 群组 <a href="https://t.me/ttpojia" rel="noopener">@ttpojia</a></p></footer>
+</div></body></html>
